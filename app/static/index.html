@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IntelliDoc AI Platform — Document Intelligence</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="logo">◆</div>
+    <h1>IntelliDoc <span>AI Platform</span></h1>
+    <p>Upload documents. Ask questions. Get answers with citations.<br>
+    RAG-style retrieval, summarisation, keywords &amp; sentiment — fully offline, no API key.</p>
+    <div class="stats" id="stats">Loading index…</div>
+  </div>
+</header>
+
+<main class="grid">
+  <section class="card">
+    <h2>💬 Ask your documents</h2>
+    <div class="ask-row">
+      <input id="question" type="text" placeholder="e.g. What is retrieval augmented generation?" />
+      <button id="askBtn" class="primary">Ask</button>
+    </div>
+    <div class="chips">
+      <button class="chip">What is RAG and why does it reduce hallucination?</button>
+      <button class="chip">How many days of annual leave do employees get?</button>
+      <button class="chip">How efficient are modern solar panels?</button>
+    </div>
+    <div id="answer" class="answer hidden"></div>
+  </section>
+
+  <section class="card">
+    <h2>📄 Documents</h2>
+    <div id="documents" class="docs"></div>
+    <h3>Add a document</h3>
+    <input id="docTitle" type="text" placeholder="Document title" />
+    <textarea id="docText" rows="5" placeholder="Paste document text (min. 50 characters)…"></textarea>
+    <div class="row">
+      <button id="addBtn" class="primary">Add &amp; index</button>
+      <label class="upload">Upload .txt / .pdf
+        <input id="fileInput" type="file" accept=".txt,.md,.pdf" hidden>
+      </label>
+    </div>
+    <p id="docMsg" class="msg"></p>
+  </section>
+
+  <section class="card wide">
+    <h2>🔍 Analyse any text</h2>
+    <textarea id="analyzeText" rows="5" placeholder="Paste text to summarise and analyse…"></textarea>
+    <button id="analyzeBtn" class="primary">Analyse</button>
+    <div id="analysis" class="analysis hidden"></div>
+  </section>
+</main>
+
+<footer>Built by <strong>Syed Hammad Ali</strong> · Artificial Intelligence Engineer ·
+FastAPI · scikit-learn TF-IDF retrieval · Docker</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
