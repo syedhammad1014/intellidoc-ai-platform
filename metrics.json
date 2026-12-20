@@ -1,0 +1,213 @@
+{
+  "questions": 15,
+  "documents_indexed": 3,
+  "chunks_indexed": 13,
+  "retrieval_accuracy_at_1": 1.0,
+  "retrieval_accuracy_at_3": 1.0,
+  "mean_answer_term_recall": 1.0,
+  "mean_confidence": 0.2681,
+  "details": [
+    {
+      "question": "What is retrieval augmented generation and why does it reduce hallucination?",
+      "expected_document": "Artificial Intelligence Overview",
+      "retrieved_documents": [
+        "Artificial Intelligence Overview",
+        "Climate And Energy",
+        "Remote Work Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Retrieval augmented generation, known as RAG, grounds a language model in external documents by retrieving relevant passages before generating an answer, which reduces hallucination and enables citations.",
+      "confidence": 0.2328,
+      "term_recall": 1.0
+    },
+    {
+      "question": "What does the attention mechanism in transformers do?",
+      "expected_document": "Artificial Intelligence Overview",
+      "retrieved_documents": [
+        "Artificial Intelligence Overview",
+        "Artificial Intelligence Overview",
+        "Remote Work Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "The attention mechanism lets a model weigh the relevance of different input tokens when producing each output.",
+      "confidence": 0.2168,
+      "term_recall": 1.0
+    },
+    {
+      "question": "How is overfitting defined and how can it be reduced?",
+      "expected_document": "Artificial Intelligence Overview",
+      "retrieved_documents": [
+        "Artificial Intelligence Overview",
+        "Artificial Intelligence Overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Regularisation, cross-validation and larger datasets help reduce overfitting. Overfitting occurs when a model memorises training data and fails to generalise to new examples.",
+      "confidence": 0.1506,
+      "term_recall": 1.0
+    },
+    {
+      "question": "What is the difference between precision and recall?",
+      "expected_document": "Artificial Intelligence Overview",
+      "retrieved_documents": [
+        "Artificial Intelligence Overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "The F1 score balances precision and recall. Precision measures how many predicted positives are correct, while recall measures how many actual positives were found.",
+      "confidence": 0.2413,
+      "term_recall": 1.0
+    },
+    {
+      "question": "What do object detection models such as YOLO do?",
+      "expected_document": "Artificial Intelligence Overview",
+      "retrieved_documents": [
+        "Artificial Intelligence Overview",
+        "Artificial Intelligence Overview",
+        "Artificial Intelligence Overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Object detection models such as YOLO locate and classify objects in images and video in real time.",
+      "confidence": 0.2601,
+      "term_recall": 1.0
+    },
+    {
+      "question": "How many days per week may employees work remotely?",
+      "expected_document": "Remote Work Policy",
+      "retrieved_documents": [
+        "Remote Work Policy",
+        "Remote Work Policy",
+        "Remote Work Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Employees may work remotely up to five days per week with manager approval.",
+      "confidence": 0.306,
+      "term_recall": 1.0
+    },
+    {
+      "question": "What is the home office stipend amount?",
+      "expected_document": "Remote Work Policy",
+      "retrieved_documents": [
+        "Remote Work Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Every remote employee receives a home office stipend of 500 dollars per year for equipment such as monitors, chairs and keyboards.",
+      "confidence": 0.2138,
+      "term_recall": 1.0
+    },
+    {
+      "question": "How many days of paid annual leave do employees receive?",
+      "expected_document": "Remote Work Policy",
+      "retrieved_documents": [
+        "Remote Work Policy",
+        "Remote Work Policy",
+        "Remote Work Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Employees are entitled to 25 days of paid annual leave plus public holidays in their country of residence.",
+      "confidence": 0.3052,
+      "term_recall": 1.0
+    },
+    {
+      "question": "Within what time must security incidents be reported?",
+      "expected_document": "Remote Work Policy",
+      "retrieved_documents": [
+        "Remote Work Policy",
+        "Remote Work Policy",
+        "Artificial Intelligence Overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Security incidents must be reported to the security team within one hour of discovery.",
+      "confidence": 0.2831,
+      "term_recall": 1.0
+    },
+    {
+      "question": "How long is parental leave for the primary caregiver?",
+      "expected_document": "Remote Work Policy",
+      "retrieved_documents": [
+        "Remote Work Policy",
+        "Remote Work Policy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Parental leave is 16 weeks at full pay for the primary caregiver.",
+      "confidence": 0.2893,
+      "term_recall": 1.0
+    },
+    {
+      "question": "By how much have global temperatures risen since pre-industrial times?",
+      "expected_document": "Climate And Energy",
+      "retrieved_documents": [
+        "Climate And Energy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Climate and Renewable Energy Report Global average temperatures have risen by approximately 1.2 degrees Celsius since the pre-industrial era, driven mainly by greenhouse gas emissions from burning fossil fuels.",
+      "confidence": 0.2503,
+      "term_recall": 1.0
+    },
+    {
+      "question": "What conversion efficiency do modern solar panels achieve?",
+      "expected_document": "Climate And Energy",
+      "retrieved_documents": [
+        "Climate And Energy",
+        "Climate And Energy",
+        "Climate And Energy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Photovoltaic panels convert sunlight directly into electricity, and modern panels achieve conversion efficiencies above 22 percent.",
+      "confidence": 0.2468,
+      "term_recall": 1.0
+    },
+    {
+      "question": "How much power do the largest offshore wind turbines generate?",
+      "expected_document": "Climate And Energy",
+      "retrieved_documents": [
+        "Climate And Energy",
+        "Climate And Energy",
+        "Climate And Energy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "The largest offshore turbines generate more than 15 megawatts each, enough to power thousands of homes. Offshore wind turbines are larger than onshore turbines and benefit from stronger, steadier winds at sea.",
+      "confidence": 0.4026,
+      "term_recall": 1.0
+    },
+    {
+      "question": "By how much have battery prices fallen since 2010?",
+      "expected_document": "Climate And Energy",
+      "retrieved_documents": [
+        "Climate And Energy",
+        "Climate And Energy",
+        "Climate And Energy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "Battery prices have fallen by roughly 90 percent since 2010, making electric cars competitive with petrol cars on total cost of ownership.",
+      "confidence": 0.2297,
+      "term_recall": 1.0
+    },
+    {
+      "question": "What share of emissions reductions could energy efficiency deliver by 2040?",
+      "expected_document": "Climate And Energy",
+      "retrieved_documents": [
+        "Climate And Energy",
+        "Climate And Energy",
+        "Climate And Energy"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer": "The International Energy Agency estimates that efficiency improvements could deliver more than 40 percent of the emissions reductions needed by 2040. Energy efficiency is the fastest way to cut emissions.",
+      "confidence": 0.3925,
+      "term_recall": 1.0
+    }
+  ]
+}
