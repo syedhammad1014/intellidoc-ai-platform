@@ -1,0 +1,13 @@
+Climate and Renewable Energy Report
+
+Global average temperatures have risen by approximately 1.2 degrees Celsius since the pre-industrial era, driven mainly by greenhouse gas emissions from burning fossil fuels. Carbon dioxide is the largest contributor, followed by methane from agriculture and waste.
+
+Solar power is now the cheapest source of new electricity generation in most regions. Photovoltaic panels convert sunlight directly into electricity, and modern panels achieve conversion efficiencies above 22 percent. Battery storage allows solar energy generated at midday to be used in the evening peak.
+
+Wind energy provides a growing share of electricity in Europe. Offshore wind turbines are larger than onshore turbines and benefit from stronger, steadier winds at sea. The largest offshore turbines generate more than 15 megawatts each, enough to power thousands of homes.
+
+Hydroelectric power remains the largest source of renewable electricity worldwide. Dams store water in reservoirs and release it through turbines on demand, providing flexible generation that complements variable solar and wind.
+
+Electric vehicles reduce transport emissions when charged with clean electricity. Battery prices have fallen by roughly 90 percent since 2010, making electric cars competitive with petrol cars on total cost of ownership. Charging infrastructure is expanding along highways and in cities.
+
+Energy efficiency is the fastest way to cut emissions. Insulating buildings, using heat pumps instead of gas boilers, and adopting LED lighting all reduce demand. The International Energy Agency estimates that efficiency improvements could deliver more than 40 percent of the emissions reductions needed by 2040.

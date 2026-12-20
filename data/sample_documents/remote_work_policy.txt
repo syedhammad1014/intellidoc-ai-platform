@@ -1,0 +1,13 @@
+Remote Work Policy Handbook
+
+This handbook describes the remote work policy for all employees and contractors. Employees may work remotely up to five days per week with manager approval. Core collaboration hours are 10:00 to 16:00 in the employee's local time zone, during which team members must be reachable on chat and available for meetings.
+
+Every remote employee receives a home office stipend of 500 dollars per year for equipment such as monitors, chairs and keyboards. The company provides a laptop, a headset and access to the corporate VPN. Employees must use the VPN whenever accessing internal systems from public networks.
+
+Performance is measured by outcomes, not by hours online. Each team holds a weekly planning meeting on Monday and a retrospective every second Friday. Daily stand-up updates are written asynchronously in the team channel to respect different time zones.
+
+Employees are entitled to 25 days of paid annual leave plus public holidays in their country of residence. Sick leave does not require a medical certificate for absences of up to three consecutive days. Parental leave is 16 weeks at full pay for the primary caregiver.
+
+Information security is a shared responsibility. Passwords must be stored in the approved password manager and multi-factor authentication is mandatory for every company account. Customer data must never be copied to personal devices or personal cloud storage. Security incidents must be reported to the security team within one hour of discovery.
+
+New remote hires complete a two-week onboarding programme with a buddy assigned from their team. The onboarding covers company tools, security training and the product roadmap. Probation lasts three months, after which a formal review decides confirmation.

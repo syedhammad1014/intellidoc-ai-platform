@@ -1,0 +1,13 @@
+Artificial Intelligence Overview
+
+Artificial intelligence is the field of building systems that can perceive, learn, reason and act. Machine learning is the subfield where models learn patterns from data instead of following hand-written rules. Deep learning uses multi-layer neural networks to learn representations directly from raw inputs such as images, audio and text.
+
+Computer vision enables machines to interpret visual information. Object detection models such as YOLO locate and classify objects in images and video in real time. Image classification assigns a single label to an entire image, while semantic segmentation labels every pixel.
+
+Natural language processing deals with human language. Large language models are trained on vast text corpora to predict the next token, which gives them abilities in summarisation, translation and question answering. Retrieval augmented generation, known as RAG, grounds a language model in external documents by retrieving relevant passages before generating an answer, which reduces hallucination and enables citations.
+
+Training a model requires data, compute and evaluation. Overfitting occurs when a model memorises training data and fails to generalise to new examples. Regularisation, cross-validation and larger datasets help reduce overfitting. Precision measures how many predicted positives are correct, while recall measures how many actual positives were found. The F1 score balances precision and recall.
+
+Transformers are the dominant architecture in modern AI. The attention mechanism lets a model weigh the relevance of different input tokens when producing each output. Transformers power large language models and vision transformers alike.
+
+Responsible AI requires attention to bias, privacy and transparency. Models trained on biased data can produce unfair outcomes. Explainability techniques help practitioners understand why a model made a particular prediction. Human oversight remains essential when AI systems are deployed in healthcare, finance and other high-stakes domains.
